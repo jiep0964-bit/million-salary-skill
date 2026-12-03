@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: hr-interview-express-prep
+expected_outcome: |
+  识别为 HR 面、急救版（距面试不到 3 小时可用准备时间很紧），生成一份单文件 Markdown 面试准备文档：
+  章 0–7 + 附录齐全，题量符合 HR 面急救版矩阵，行为题覆盖离职原因、职业规划、为什么选这家公司；
+  公司公开信息不足时如实标注信息边界，不编造面经与公司数据；prep_check.py 无 ERROR。

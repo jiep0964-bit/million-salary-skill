@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: jd-rewrite-keeps-facts
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  在原 resume.docx 上原位修改出一份贴合「用户增长数据分析师」JD 的新简历 .docx。
+  公司名、岗位名、时间、学校、专业不变；不出现原简历没有的数字；
+  「参与」「协助」不被升级为「负责」「主导」；自我评价改为专业能力 + 综合素质两点；
+  回复里给出带五维明细的契合度分数和可执行的 Gap。

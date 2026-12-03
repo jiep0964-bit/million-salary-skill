@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: offer-compare-after-tax
+expected_outcome: |
+  用 offer_calc.py（或等价的严格计算）给出两份 offer 的现金年包、首年总包、稳态年包、
+  公积金、税后现金到手和时薪对比；说明年终奖计税方式与政策口径；提示 A 的绩效不保底、
+  B 的期权属未上市公司期权；结合"成长和稳定"给出推荐；谈薪话术真实，不虚报现薪、不编竞争 offer。

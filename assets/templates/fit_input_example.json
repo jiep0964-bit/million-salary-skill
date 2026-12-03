@@ -1,0 +1,32 @@
+{
+  "mode": "jd",
+  "target": "示例科技 · 战略分析师",
+  "hard": {"学历": true, "年限": true, "专业": true, "技能证书": false, "地点到岗": true},
+  "duties": [
+    {"duty": "行业与竞对研究", "level": "强"},
+    {"duty": "撰写分析报告", "level": "中"},
+    {"duty": "搭建经营看板", "level": "无"},
+    {"duty": "跨部门推进策略落地", "level": "中"},
+    {"duty": "专家访谈与纪要", "level": "强"}
+  ],
+  "evidence": {"数字量级": true, "工具方法": true, "产出与使用者": false, "角色一致": true},
+  "insight": {"业务链条": "是", "术语": "是", "公司了解": "部分"},
+  "expression": {"关键词": true, "结构": true, "规范": true, "篇幅": true},
+  "baseline": {
+    "hard": {"学历": true, "年限": true, "专业": true, "技能证书": false, "地点到岗": true},
+    "duties": [
+      {"duty": "行业与竞对研究", "level": "中"},
+      {"duty": "撰写分析报告", "level": "弱"},
+      {"duty": "搭建经营看板", "level": "无"},
+      {"duty": "跨部门推进策略落地", "level": "中"},
+      {"duty": "专家访谈与纪要", "level": "中"}
+    ],
+    "evidence": {"数字量级": true, "工具方法": false, "产出与使用者": false, "角色一致": true},
+    "insight": {"业务链条": "部分", "术语": "部分", "公司了解": "否"},
+    "expression": {"关键词": false, "结构": true, "规范": true, "篇幅": true}
+  },
+  "quick": [
+    {"company": "示例集团", "title": "商业分析师", "hard": 100, "task": 75, "evidence": 50},
+    {"company": "示例网络", "title": "战略研究员", "hard": 75, "task": 75, "evidence": 75}
+  ]
+}

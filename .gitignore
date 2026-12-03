@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+# 求职工作台里是个人简历与求职记录，永远不要提交
+求职工作台/
+evals/results/
+*.tmp
+~$*.docx

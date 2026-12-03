@@ -1,0 +1,30 @@
+{
+  "page": {"size": "A4", "pages": 1, "margins_cm": {"top": 1.9, "bottom": 1.7, "left": 2.0, "right": 2.0}},
+  "style": {
+    "cjk_font": "微软雅黑",
+    "latin_font": "Calibri",
+    "body_size": 10.5,
+    "date_size": 10,
+    "heading_size": 11,
+    "name_size": 19,
+    "line_spacing": 1.15,
+    "space_after": 2,
+    "heading_space_before": 8,
+    "bullet_indent_cm": 0.42
+  },
+  "header": {"name": "张三", "contact": "138-0000-0000 ｜ zhang@example.com ｜ 上海 ｜ 求职意向：行业研究"},
+  "blocks": [
+    {"type": "heading", "text": "教育背景"},
+    {"type": "entry", "left": "某某大学 ｜ 金融学 本科", "right": "2022.09–2026.06"},
+    {"type": "bullet", "text": "GPA 3.7/4.0（专业前 10%）；相关课程：公司金融、计量经济学、财务报表分析"},
+    {"type": "heading", "text": "实习经历"},
+    {"type": "entry", "left": "某某科技 ｜ 产品经理实习生", "right": "2025.03–2025.09"},
+    {"type": "bullet", "text": "梳理 6 家同类产品的会员体系与定价，形成 12 页对比材料，被组内用作改版讨论的输入。"},
+    {"type": "bullet", "text": "访谈 20 位用户，把“找不到入口”拆成 3 类场景，其中 2 条进入当季需求池。"},
+    {"type": "heading", "text": "技能"},
+    {"type": "kv", "label": "数据", "text": "SQL（多表关联、窗口函数）；Excel 数据透视表与简单建模"},
+    {"type": "heading", "text": "自我评价"},
+    {"type": "kv", "label": "专业能力", "text": "定性与定量研究都能做，能把用户反馈和业务数据落成结论与建议"},
+    {"type": "kv", "label": "综合素质", "text": "自驱、抗压，对数据敏感，习惯跨团队把事项跟进到底"}
+  ]
+}

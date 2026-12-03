@@ -1,0 +1,42 @@
+{
+  "_说明": "金额单位：元（人民币）。社保/公积金基数上限每个城市每年不同，请检索当地当年官方标准后填写；不填则按月 base 全额计算并给出提示。以下数字均为示例。",
+  "special_deduction_monthly": 3000,
+  "weights": {"成长空间": 30, "平台履历": 20, "团队上级": 15, "稳定性": 15, "工作强度": 10, "通勤城市": 10},
+  "offers": [
+    {
+      "name": "示例 A · 高级产品经理",
+      "currency": "CNY",
+      "base_monthly": 45000,
+      "paid_months": 12,
+      "extra_months": 1,
+      "bonus_months": 3,
+      "bonus_guaranteed": false,
+      "sign_on": 80000,
+      "stock": {"total": 600000, "years": 4, "schedule": [25, 25, 25, 25]},
+      "allowance_monthly": 0,
+      "si_base_cap": 36000,
+      "si_personal_rate": 0.105,
+      "hf_base_cap": 36000,
+      "hf_rate": 0.07,
+      "hours_per_week": 55,
+      "scores": {"成长空间": 4, "平台履历": 5, "团队上级": 3, "稳定性": 4, "工作强度": 2, "通勤城市": 3}
+    },
+    {
+      "name": "示例 B · 产品负责人",
+      "currency": "CNY",
+      "base_monthly": 55000,
+      "paid_months": 12,
+      "extra_months": 2,
+      "bonus_months": 0,
+      "sign_on": 0,
+      "stock": {"total": 300000, "years": 4, "schedule": [25, 25, 25, 25]},
+      "stock_unlisted": true,
+      "allowance_monthly": 1500,
+      "si_base_cap": 36000,
+      "hf_base_cap": 36000,
+      "hf_rate": 0.12,
+      "hours_per_week": 50,
+      "scores": {"成长空间": 5, "平台履历": 3, "团队上级": 4, "稳定性": 3, "工作强度": 3, "通勤城市": 4}
+    }
+  ]
+}
