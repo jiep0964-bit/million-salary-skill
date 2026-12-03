@@ -83,7 +83,7 @@ block 类型：`heading` `entry`（左侧标题加右侧日期）`bullet` `kv`�
 python scripts/page_check.py 新.docx --expect 1
 ```
 
-脚本会依次尝试 Word（Windows COM）、LibreOffice，都没有时按字符量估算（会标注"估算"）。页数要和原件一致：原件 1 页就 1 页；原件 2 页且内容没有减少就 2 页。末页不能只有 1–3 行。
+脚本会依次尝试 Word 或 WPS（Windows COM）、LibreOffice，都没有时按字符量估算（会标注"估算"）。页数要和原件一致：原件 1 页就 1 页；原件 2 页且内容没有减少就 2 页。末页不能只有 1–3 行。
 
 ### 5.2 一致性
 - 对新文件重新运行 `resume_parse.py`，把文字和 S4 确认的文字稿逐段核对。

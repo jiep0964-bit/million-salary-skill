@@ -98,7 +98,7 @@ license: MIT
 | `resume_lint.py` | 对照原简历检查新稿：新增数字、角色升级、身份字段变动、禁用词、长标题、改写幅度、句式雷同 | `python scripts/resume_lint.py --original 简历.docx --new 新稿.md` |
 | `docx_inplace.py` | 在**原 Word 文件**上逐段替换、插入、删除，保留字体、编号、表格、文本框和页面设置 | `python scripts/docx_inplace.py 原.docx edits.json 新.docx` |
 | `build_resume.py` | 没有原 Word 时（只有 PDF 或文本），按 spec 重建一份规整的简历 | `python scripts/build_resume.py --spec spec.json --out 新.docx` |
-| `page_check.py` | 数页数、检查末页孤行；依次尝试 Word、LibreOffice，都没有时用估算 | `python scripts/page_check.py 新.docx --expect 1` |
+| `page_check.py` | 数页数、检查末页孤行；依次尝试 Word、WPS、LibreOffice，都没有时用估算 | `python scripts/page_check.py 新.docx --expect 1` |
 | `fit_score.py` | 契合度五维打分，输出明细，可以做改写前后对比 | `python scripts/fit_score.py fit.json` |
 | `prep_check.py` | 面试准备文档自检：字数、章节、各章题量、标签数量、手机端可读性、引用编号 | `python scripts/prep_check.py 文档.md` |
 | `offer_calc.py` | 计算 offer 的现金年包、总包、公积金、税后到手估算（中国个税）和时薪，并横向对比 | `python scripts/offer_calc.py offers.json` |

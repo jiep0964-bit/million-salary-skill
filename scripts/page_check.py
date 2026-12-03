@@ -61,7 +61,7 @@ def via_com(docx_path: Path, pdf_path: Path):
         try:
             proc = subprocess.run(
                 ["powershell", "-NoProfile", "-NonInteractive", "-Command", script],
-                capture_output=True, text=True, timeout=180,
+                capture_output=True, text=True, errors="replace", timeout=180,
             )
         except (OSError, subprocess.TimeoutExpired):
             continue
@@ -94,7 +94,7 @@ def via_libreoffice(docx_path: Path, outdir: Path):
     try:
         subprocess.run(
             [soffice, "--headless", "--norestore", "--convert-to", "pdf", "--outdir", str(outdir), str(docx_path)],
-            capture_output=True, text=True, timeout=180,
+            capture_output=True, text=True, errors="replace", timeout=180,
         )
     except (OSError, subprocess.TimeoutExpired):
         return None
